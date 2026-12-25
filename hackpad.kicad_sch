@@ -1173,6 +1173,18 @@
 		(color 0 0 0 0)
 		(uuid "9c853935-cb8c-4b88-8432-e2791b94472c")
 	)
+	(no_connect
+		(at 62.23 69.85)
+		(uuid "8c48ca7c-bd3b-4e0c-91aa-ca35ed83ad8b")
+	)
+	(no_connect
+		(at 62.23 77.47)
+		(uuid "a6740656-3e3f-4a94-9112-5625adcb5f96")
+	)
+	(no_connect
+		(at 102.87 62.23)
+		(uuid "cd45290d-6ef1-45ae-a7a3-2302c262c30e")
+	)
 	(wire
 		(pts
 			(xy 38.1 63.5) (xy 38.1 67.31)
@@ -1619,7 +1631,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(property "Footprint" "User Footprints:SSD1306-0.91-OLED-4pin-128x32"
 			(at 82.55 34.29 0)
 			(effects
 				(font
@@ -2037,7 +2049,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
+		(property "Footprint" "User Footprints 2:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
 			(at 64.77 67.31 0)
 			(effects
 				(font
